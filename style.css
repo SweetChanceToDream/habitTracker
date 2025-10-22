@@ -1,0 +1,124 @@
+.habit-form {
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: #f5f5f5;
+    border-radius: 4px;
+}
+
+.habit-form input {
+    margin-right: 5px;
+    padding: 5px;
+}
+
+.habit-form button {
+    margin-right: 5px;
+    padding: 5px 10px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 3rem;  /* increased padding */
+    line-height: 1.8;  /* increased line height */
+    transition: background-color 0.3s, color 0.3s;
+}
+
+h1 {
+    margin-bottom: 3rem;  /* increased margin */
+    font-size: 2.8rem;  /* larger font */
+    font-weight: 700;
+    letter-spacing: -0.5px;  /* tighter letter spacing */
+}
+
+#habitList {
+    list-style: none;
+    margin: 2rem 0;  /* added vertical margin */
+}
+
+#habitList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem;  /* increased padding */
+    margin-bottom: 1rem;  /* increased margin */
+    background-color: #f5f5f5;
+    border-radius: 12px;  /* increased border radius */
+    transition: transform 0.2s;
+}
+
+#habitList li:hover {
+    transform: translateX(5px);
+}
+
+button {
+    padding: 0.75rem 1.5rem;  /* increased padding */
+    margin: 0 0.5rem;  /* added margin */
+    font-size: 0.95rem;  /* slightly larger font */
+    border: none;
+    border-radius: 4px;
+    background-color: #007AFF;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#darkModeBtn {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    background-color: #333;
+}
+
+.habit-form {
+    margin: 2rem 0;  /* increased margin */
+    padding: 1.5rem;  /* increased padding */
+}
+
+.habit-form input {
+    padding: 0.75rem;  /* increased padding */
+    margin-right: 1rem;  /* increased margin */
+    width: 60%;  /* wider input field */
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+#progress {
+    margin: 3rem 0 2rem 0;  /* increased margins */
+    padding: 1.5rem;  /* increased padding */
+    background-color: #e8f5e9;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 1.1rem;  /* larger font */
+}
+
+/* Dark mode styles */
+body.dark-mode {
+    background-color: #1a1a1a;
+    color: white;
+}
+
+body.dark-mode #habitList li {
+    background-color: #333;
+}
+
+body.dark-mode .habit-form {
+    background-color: #333;
+}
+
+body.dark-mode #progress {
+    background-color: #1b5e20;
+    color: white;
+}
